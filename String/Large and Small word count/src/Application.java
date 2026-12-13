@@ -11,9 +11,9 @@ public class Application {
 
         s = s.trim();
 
-        s = s.replaceAll("[^a-zA-Z\\s]", "");
+        s = s.replaceAll(".", "");
 
-        String[] words = s.split("\\s+");
+        String[] words = s.split(" ");
 
         String maxW = "", minW = "";
 
