@@ -8,7 +8,7 @@ public class Application {
         System.out.println("Enter a sentence:");
         String sentence = sc.nextLine();
 
-        String words[] = sentence.split("\\s+");
+        String words[] = sentence.split(" ");
 
         int max = -1;
         int min = Integer.MAX_VALUE;
